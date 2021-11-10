@@ -1015,7 +1015,7 @@ body参数
 |blockHeight|Long|区块高度|
 |blockHash|String|区块哈希|
 |chainCoin|String|链币种|
-|tokenAddress|String|子币种|
+|tokenAddress|String|合约地址|
 |transactionIndex|String|交易索引|
 
 ```json
@@ -1103,7 +1103,7 @@ body参数
 |blockHeight|String|区块高度|
 |blockHash|String|区块哈希|
 |chainCoin|String|链币种|
-|tokenAddress|String|子币种|
+|tokenAddress|String|合约地址|
 |timeStamp|Long|链上时间戳|
 |transactionStatus|int|链上交易状态:1-链上成功，-1-链上失败，2-链上回滚，10-区块确认中|
 |transactionIndex|String|交易索引|
@@ -1212,7 +1212,7 @@ body参数
 |blockHeight|String|区块高度|
 |blockHash|String|区块哈希|
 |chainCoin|String|链币种|
-|tokenAddress|String|子币种|
+|tokenAddress|String|合约地址|
 |timeStamp|Long|链上时间戳|
 |transactionStatus|int|链上交易状态:1-链上成功，-1-链上失败，2-链上回滚，10-区块确认中|
 |transactionIndex|String|交易索引|
@@ -1302,7 +1302,7 @@ body参数
 |blockHeight|String|区块高度|
 |blockHash|String|区块哈希|
 |chainCoin|String|链币种|
-|tokenAddress|String|子币种|
+|tokenAddress|String|合约地址|
 |timeStamp|Long|链上时间戳|
 |transactionStatus|int|链上交易状态:1-链上成功，-1-链上失败，2-链上回滚，10-区块确认中|
 |transactionIndex|String|交易索引|
@@ -1440,7 +1440,7 @@ body参数
 |blockHeight|String|区块高度|
 |blockHash|String|区块哈希|
 |chainCoin|String|链币种|
-|tokenAddress|String|子币种|
+|tokenAddress|String|合约地址|
 |timeStamp|Long|链上时间戳|
 |transactionStatus|int|链上交易状态|
 |transactionIndex|String|交易索引|
@@ -1527,7 +1527,7 @@ body参数
 |blockHash|String|区块哈希|
 |chainCoin|String|链币种|
 |decimals|int|比重精度|
-|tokenAddress|String|子币种|
+|tokenAddress|String|合约地址|
 |timeStamp|Long|链上时间戳|
 |transactionStatus|int|链上交易状态:1-链上成功，-1-链上失败，2-链上回滚，10-区块确认中|
 |transactionIndex|String|交易索引|
@@ -1710,7 +1710,7 @@ body参数
 |blockHash|String|区块哈希|
 |chainCoin|String|链币种|
 |decimals|int|比重精度|
-|tokenAddress|String|子币种|
+|tokenAddress|String|合约地址|
 |timeStamp|Long|链上时间戳|
 |transactionStatus|int|链上交易状态:1-链上成功，-1-链上失败，2-链上回滚，10-区块确认中|
 |transactionIndex|String|交易索引|
