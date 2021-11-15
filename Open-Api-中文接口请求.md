@@ -20,7 +20,7 @@
 
 {env}:域名地址
 
-测试环境：{env}/open/api/v1
+测试环境：https://api.invault.space/open/api/v1
 
 生产环境：{env}/open/api/v1
 
