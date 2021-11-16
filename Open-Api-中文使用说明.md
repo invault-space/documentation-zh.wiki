@@ -60,7 +60,9 @@ sdk中加签示例:**详情可以看sdk中SignDemo类**
 
 # 对接需要参数示例
 
-具体可以查看Example调用示例
+具体可以查看Example调用示例，我们以java为例子，
+
+https://github.com/invault-space/invault-api-java/tree/main/src/main/java/encry/example
 
 # 交易时序图
 ## 充值流程
