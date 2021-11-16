@@ -60,44 +60,7 @@ sdk中加签示例:**详情可以看sdk中SignDemo类**
 
 # 对接需要参数示例
 
-**详情可以看sdk中ApplyDemo类**
-
-```
-public class ApplyDemo {
-    /**
-     * 假设生成私钥如下
-     */
-    private static String privateKey = "MIIEvQIBADANBgkqhkiG9w0BAQEFA...........";
-    /**
-     * 完成api设置，保存公钥后平台返回key如下
-     */
-    private static String keyStr = "83c846b2433348da837b3aeb2e76fea6";
-    public static void main(String[] args) {
-        // DemoMessage为参数实体
-        DemoMessage message = new DemoMessage();
-        message.setName("小明");
-        message.setAge(18);
-        message.setAddress("上海市");
-        
-        // 符合JSON-RPC 2.0 ， queryAssetList为每个接口的method
-        RPCResult rpcResult = RPCResult.placeDate("queryAssets",message);
-        
-        // 转化为json字符串
-        String data = JSON.toJSONString(rpcResult);
-        
-        System.out.println("header头部信息~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~");
-        Long timeStamp = SignUtils.getCurrentTimestamp();
-        System.out.println("当前时间戳:"+ timeStamp);
-        System.out.println("平台返回key:"+ keyStr);
-        
-        // 生成签名--
-        String sign = SignUtils.sign(privateKey,data);
-        System.out.println("生成签名:"+sign);
-        System.out.println("body信息~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~");
-        System.out.println("正常参数:"+data);
-    }
-}
-```
+具体可以查看Example调用示例
 
 # 交易时序图
 ## 充值流程
@@ -105,5 +68,3 @@ public class ApplyDemo {
 
 ## 提币流程
 [![image.png](https://i.postimg.cc/v8WZBXnN/image.png)](https://postimg.cc/G9mCgFqF)
-
-
