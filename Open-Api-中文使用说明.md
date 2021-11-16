@@ -58,7 +58,7 @@ sdk中加签示例:**详情可以看sdk中SignDemo类**
 
 规范详情可见，[文档说明手册](https://www.jsonrpc.org/specification)
 
-# 对接需要参数示例
+# 使用示例
 
 具体可以查看Example调用示例，我们以java为例子，
 
