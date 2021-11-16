@@ -10,7 +10,7 @@
 
 # 配置说明
 平台操作界面
-// API回调界面
+[![20211116162337.png](https://i.postimg.cc/X7ZL2nzR/20211116162337.png)](https://postimg.cc/vcs5TwMh)
 
 
 **界面必要说明**
