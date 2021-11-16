@@ -65,6 +65,8 @@ sdk中加签示例:**详情可以看sdk中SignDemo类**
 https://github.com/invault-space/invault-api-java/tree/main/src/main/java/encry/example
 
 # 自定义开发说明
+描述：平台不强制使用SDK对接，您可以按照下方的规则，自定义发起网络请求完成对接
+
 ## 协议规则
 |||
 |--|--|
