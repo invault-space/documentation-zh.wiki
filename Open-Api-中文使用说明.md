@@ -64,6 +64,69 @@ sdk中加签示例:**详情可以看sdk中SignDemo类**
 
 https://github.com/invault-space/invault-api-java/tree/main/src/main/java/encry/example
 
+# 自定义开发说明
+## 协议规则
+|||
+|--|--|
+|传输方式|为保证交易安全性，采用HTTPS传输  |
+|提交方式|采用POST方法提交  |
+|数据格式|提交和返回数据都为JSON格式  |
+|字符编码|UTF-8字符编码  |
+|签名算法|RSA，详情见签名算法  |
+
+## 请求参数
+**Header参数**
+|参数名称|参数类型|是否必填|说明|
+|--|--|--|--|
+|timeStamp  |String  |是  |时间戳(毫秒) |
+|keyStr  |String  |是  |密钥字符串（平台绑定返回 |
+|sign  |String  |是  |签名（详情见签名算法） |
+
+**Body参数**
+|参数名称|参数类型|是否必填|说明|
+|--|--|--|--|
+|jsonrpc  |String  |Y  |指定JSON-RPC协议版本的字符串，必须准确写为“2.0” |
+|method |String  |Y  |要调用方法名称的字符串， |
+|id |String  |Y  |已建立客户端的唯一标识id，值必须包含一个字符串、数值或NULL空值。如果不包含该成员则被认定为是一个通知。该值一般不为NULL，若为数值则不应该包含小数。 |
+|params |JSONObject  |N  |调用方法所需要的结构化参数值，该成员参数可以被省略。 |
+
+## 返回参数
+|名称|类型|描述|
+|--|--|--|
+|jsonrpc |String  |指定JSON-RPC协议版本的字符串，必须准确写为“2.0  |
+|method |String  |要调用方法名称的字符串  |
+|id |String  |已建立客户端的唯一标识id，值必须包含一个字符串、数值或NULL空值。如果不包含该成员则被认定为是一个通知。该值一般不为NULL，若为数值则不应该包含小数。  |
+|result |JSONObject |调用方法成功后返回的json  |
+|error |JSONObject |调用方法失败后的提示信息  |
+
+**成功示例**：
+```json
+{
+    "jsonrpc": "2.0",
+    "method": "queryAssets",
+    "result": {
+        "name": "小明"
+    },
+    "id": 5136,
+    "error": null
+}
+```
+
+**失败示例**：
+```json
+{
+    "jsonrpc": "2.0",
+    "method": "queryAssets",
+    "result": null,
+    "id": 2053,
+    "error": {
+        "code": "02012",
+        "message": "币种参数不允许为空"
+    }
+}
+```
+
+
 # 交易时序图
 ## 充值流程
 [![image.png](https://i.postimg.cc/k5zgVpwk/image.png)](https://postimg.cc/VS98p4xR)
